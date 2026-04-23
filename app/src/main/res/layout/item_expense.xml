@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp" app:cardElevation="2dp" app:cardCornerRadius="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:id="@+id/tvExpenseType" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvExpenseAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/primary"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvExpenseDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/tvExpenseClaimant" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+        <TextView android:id="@+id/tvExpenseStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textStyle="italic"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp" android:gravity="end">
+            <Button android:id="@+id/btnEditExpense" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Edit" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+            <Button android:id="@+id/btnDeleteExpense" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delete" style="@style/Widget.MaterialComponents.Button.TextButton" android:textColor="#D32F2F"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

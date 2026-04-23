@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Project Expense Tracker</string>
+    
+    <!-- Main Activity - Form Labels -->
+    <string name="title_add_project">Add New Project</string>
+    <string name="label_project_id">Project ID/Code *</string>
+    <string name="label_project_name">Project Name *</string>
+    <string name="label_project_description">Project Description *</string>
+    <string name="label_start_date">Start Date *</string>
+    <string name="label_end_date">End Date *</string>
+    <string name="label_project_manager">Project Manager/Owner *</string>
+    <string name="label_project_status">Project Status *</string>
+    <string name="label_project_budget">Project Budget ($) *</string>
+    <string name="label_special_requirements">Special Requirements</string>
+    <string name="label_client_department">Client/Department Information</string>
+    <string name="label_priority_level">Priority Level *</string>
+    <string name="label_project_location">Project Location</string>
+    <string name="label_contact_email">Contact Email</string>
+    
+    <!-- Hints -->
+    <string name="hint_project_id">e.g., PRJ-001</string>
+    <string name="hint_project_name">e.g., Office Renovation</string>
+    <string name="hint_project_description">Describe the project purpose and goals</string>
+    <string name="hint_select_date">Select Date</string>
+    <string name="hint_project_manager">Enter manager name</string>
+    <string name="hint_project_budget">e.g., 50000.00</string>
+    <string name="hint_special_requirements">e.g., Projector, Wi-Fi, Catering</string>
+    <string name="hint_client_department">e.g., Marketing Department</string>
+    <string name="hint_project_location">e.g., Building A, Floor 3</string>
+    <string name="hint_contact_email">e.g., manager@company.com</string>
+    
+    <!-- Project Status Options -->
+    <string name="status_active">Active</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_on_hold">On Hold</string>
+    
+    <!-- Priority Level Options -->
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    
+    <!-- Error Messages -->
+    <string name="error_project_id">Please enter the project ID/code</string>
+    <string name="error_project_name">Please enter the project name</string>
+    <string name="error_project_description">Please enter the project description</string>
+    <string name="error_start_date">Please select a start date</string>
+    <string name="error_end_date">Please select an end date</string>
+    <string name="error_project_manager">Please enter the project manager/owner</string>
+    <string name="error_project_status">Please select a project status</string>
+    <string name="error_project_budget">Please enter the project budget</string>
+    <string name="error_invalid_budget">Please enter a valid budget amount (greater than 0)</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_end_date_before_start">End date must be after start date</string>
+    <string name="error_priority_level">Please select a priority level</string>
+    
+    <!-- Buttons -->
+    <string name="button_submit">Submit</string>
+    <string name="button_confirm">Confirm</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_select_date">Select</string>
+    
+    <!-- Confirmation Activity -->
+    <string name="title_confirm_project">Confirm Project Details</string>
+    <string name="section_required">Required Information</string>
+    <string name="section_optional">Optional Information</string>
+    <string name="label_not_provided">Not provided</string>
+    <string name="message_project_saved">Project saved successfully!</string>
+    
+    <!-- Date Picker Dialog -->
+    <string name="date_picker_title">Select Date</string>
+    <string name="date_picker_ok">OK</string>
+    <string name="date_picker_cancel">Cancel</string>
+    
+    <!-- Currency format -->
+    <string name="currency_format">$%.2f</string>
+</resources>
